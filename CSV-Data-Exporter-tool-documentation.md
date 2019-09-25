@@ -11,3 +11,13 @@ Notes:
 The SQL query can't contain any line breaks
 Only SELECT SQL queries are allowed
 
+
+Use the following Procedures for the required needs. 
+
+1. ASB(cc,dd,ss) - This for calling  getting XYZ values
+* cc - Groupid
+* dd - start date 
+* ss -chain id 
+
+
+
